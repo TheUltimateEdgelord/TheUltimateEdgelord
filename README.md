@@ -1,5 +1,4 @@
-## Hi there 👋
-
+Greetings Mortals... My name is Shadow but most people call me Shads.
 <!--
 **TheUltimateEdgelord/TheUltimateEdgelord** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
