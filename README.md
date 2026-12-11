@@ -8,4 +8,4 @@ Greetings Mortals... My name is Shadow but most people call me Shads. I'm 22 yea
 
 ![](https://pbs.twimg.com/media/GcYZZFRWkAAifxP?format=jpg&name=900x900)
 
-![](https://img1.picmix.com/output/stamp/normal/4/2/0/9/2609024_624c6.png)
+![](https://img1.picmix.com/output/stamp/normal/4/2/0/9/2609024_624c6.png) ![](https://img1.picmix.com/output/stamp/thumb/0/0/6/0/2750600_fca2f.jpg)
