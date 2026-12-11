@@ -1,4 +1,6 @@
-Greetings Mortals... My name is Shadow but most people call me Shads.
+[]!(https://www.pinterest.com/pin/878483471050973177/)
+
+Greetings Mortals... My name is Shadow but most people call me Shads. I'm 22 years old and i enjoy drinking coffee :D I'm a Sonic, Amy AND Shadow Kin (YES I Kin Shadow now too AHAHAHAHHA I LOVE HIM SM) and I'm also a sonamy AND a sonadow fan (yes gang they grew on me ok...?) I also love other Ships like taiream, silvaze, vectilla etc.
 <!--
 **TheUltimateEdgelord/TheUltimateEdgelord** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -13,3 +15,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+![](https://pbs.twimg.com/media/GcYZZFRWkAAifxP?format=jpg&name=900x900)
